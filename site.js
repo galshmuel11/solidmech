@@ -27,7 +27,6 @@ function initializeCarousel(hero) {
   const selectors = [...hero.querySelectorAll(".selector")];
   const controls = hero.querySelector(".feature-controls");
   const motion = hero.querySelector(".motion-control");
-  const caption = hero.querySelector(".media-caption");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const videos = [...hero.querySelectorAll("video")];
   const requested = new URLSearchParams(window.location.search).get("feature");
@@ -66,7 +65,6 @@ function initializeCarousel(hero) {
       slide.classList.toggle("active", selected);
       selectors[position].setAttribute("aria-pressed", String(selected));
     });
-    caption.textContent = slides[current].dataset.caption;
     const video = slides[current].querySelector("video");
     if (playing && video?.readyState >= 1) video.currentTime = 0;
     syncPlayback();

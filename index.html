@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Gal Shmuel’s research group at the Technion studies how material structure shapes deformation, elastic waves and heat flow.">
   <title>Mechanics of Advanced Materials · Gal Shmuel’s Group</title>
-  <link rel="stylesheet" href="site.css?v=4">
-  <link rel="stylesheet" href="home.css?v=4">
-  <script src="site.js?v=5" defer></script>
-  <link rel="stylesheet" href="projects.css">
+  <link rel="stylesheet" href="site.css?v=bbd4282b">
+  <link rel="stylesheet" href="home.css?v=cebabf23">
+  <script src="site.js?v=037e31db" defer></script>
+  <link rel="stylesheet" href="projects.css?v=d7d5c918">
   <script src="projects.js" defer></script>
   <script src="home-nav.js" defer></script>
 </head>
@@ -34,67 +34,58 @@
     </nav>
   </header>
   <main id="main">
-    <h1 class="sr-only">Mechanics of Advanced Materials — research from Gal Shmuel’s group</h1>
-    <section class="hero" id="home" tabindex="-1" aria-label="Featured research" aria-roledescription="carousel">
-      <div class="feature-slide conversion active" id="feature-thermal" role="group" aria-roledescription="slide" aria-label="1 of 5, heat and elastic waves" data-caption="Thermal pulse in red · Elastic response in blue">
-        <div class="wrap conversion-layout">
-          <div class="feature-text">
-            <h2>What changes when you heat <em>the other side?</em></h2>
-            <p>A thermal pulse makes a bilayer expand and sends an elastic wave into its surroundings. Heating the copper face of this sample launches a much stronger wave than heating the silica face.</p>
-            <a href="?feature=bilayer#home">Watch the simulation <span aria-hidden="true">→</span></a>
-          </div>
-          <img src="assets/thermoelastic-conversion.png" width="480" height="480" alt="Above, heating from the left sends a small elastic wave to the right. Below, heating from the right sends a much larger wave to the left." fetchpriority="high">
+    <section class="hero" id="home" tabindex="-1" aria-labelledby="home-intro-title">
+      <div class="wrap hero-layout">
+        <div class="group-intro">
+          <h1 id="home-intro-title">Designing materials where <em>mechanics, physics, and math</em> meet</h1>
+          <p>We develop theories and models for composite, active, and soft materials. Our objective is to unveil and model the rich physical phenomena that arise in these materials from dynamics, deformation, microstructure, symmetry breaking, and coupled-field interactions. These insights advance metamaterials: artificial composites with macroscopic properties not found in nature or superior to those of their constituents.</p>
         </div>
-      </div>
-      <div class="feature-slide waves" id="feature-waves" role="group" aria-roledescription="slide" aria-label="2 of 5, frozen elastic wave" data-caption="Calculated displacement near the frozen mode · 4.15 kHz, slowed" aria-hidden="true" inert>
-        <div class="feature-media"><video muted loop playsinline preload="none" poster="assets/elastic-wave-poster.webp" aria-label="Slowed animation of a shear wave striking a laminate obliquely. Warm and cool colors show opposite signs of displacement normal to the layers."><source src="assets/elastic-wave.mp4" type="video/mp4"></video></div>
-        <div class="wrap feature-content">
-          <div class="feature-text">
-            <h2>When an elastic wave <em>freezes in one direction</em></h2>
-            <p>At a particular frequency, three wave modes coalesce. Energy can still enter the laminate as the group velocity across its layers vanishes.</p>
-            <a href="https://doi.org/10.1016/j.jmps.2024.105590">Read the paper <span aria-hidden="true">↗</span></a>
+        <div class="feature-reel" role="region" aria-roledescription="carousel" aria-label="Featured research">
+          <div class="feature-stage">
+            <figure id="feature-thermal" class="feature-slide active" role="group" aria-roledescription="slide" aria-label="1 of 5, heat and elastic waves">
+              <a class="slide-visual" href="assets/thermoelastic-conversion.png" aria-label="Open the heat and elastic waves image full size" title="Open the heat and elastic waves image full size">
+                <img src="assets/thermoelastic-conversion.png" width="480" height="480" alt="Above, heating from the left sends a small elastic wave to the right. Below, heating from the right sends a much larger wave to the left." fetchpriority="high">
+                <span class="expand-visual" aria-hidden="true">⤢</span>
+              </a>
+              <figcaption><a class="paper-caption" href="https://doi.org/10.1103/5wrg-sq8s">Multiphysics bianisotropy in wave-diffusion metamaterials <span aria-hidden="true">↗</span></a></figcaption>
+            </figure>
+            <figure id="feature-waves" class="feature-slide" role="group" aria-roledescription="slide" aria-label="2 of 5, frozen elastic wave" aria-hidden="true" inert>
+              <a class="slide-visual" href="assets/elastic-wave.mp4" aria-label="Open the frozen elastic wave animation full size" title="Open the frozen elastic wave animation full size">
+                <video muted loop playsinline preload="none" poster="assets/elastic-wave-poster.webp" aria-label="Slowed animation of a shear wave striking a laminate obliquely. Warm and cool colors show opposite signs of displacement normal to the layers."><source src="assets/elastic-wave.mp4" type="video/mp4"></video>
+                <span class="expand-visual" aria-hidden="true">⤢</span>
+              </a>
+              <figcaption><a class="paper-caption" href="https://doi.org/10.1016/j.jmps.2024.105590">Third-order exceptional points and frozen modes in planar elastic laminates <span aria-hidden="true">↗</span></a></figcaption>
+            </figure>
+            <figure id="feature-refraction" class="feature-slide" role="group" aria-roledescription="slide" aria-label="3 of 5, negative refraction" data-dwell="9000" aria-hidden="true" inert>
+              <a class="slide-visual" href="assets/lustig-refraction.mp4" aria-label="Open the negative refraction animation full size" title="Open the negative refraction animation full size">
+                <video muted loop playsinline preload="none" poster="assets/lustig-refraction.webp" aria-label="Finite-element simulation of a 100 kHz pressure wave. Arrows show the incident and negatively refracted energy directions on opposite sides of the interface normal."><source src="assets/lustig-refraction.mp4" type="video/mp4"></video>
+                <span class="expand-visual" aria-hidden="true">⤢</span>
+              </a>
+              <figcaption><a class="paper-caption" href="https://doi.org/10.1016/j.jmps.2019.103719">Anomalous energy transport in laminates with exceptional points <span aria-hidden="true">↗</span></a></figcaption>
+            </figure>
+            <figure id="feature-torus" class="feature-slide" role="group" aria-roledescription="slide" aria-label="4 of 5, torus flow and band gaps" data-dwell="10500" aria-hidden="true" inert>
+              <a class="slide-visual" href="assets/torus-band-gaps.mp4" aria-label="Open the torus flow and band gaps animation full size" title="Open the torus flow and band gaps animation full size">
+                <video muted loop playsinline preload="none" poster="assets/torus-band-gaps.webp" aria-label="A moving point on the folded torus and a horizontal frequency marker on the Bloch band diagram cross their shaded gap boundaries together."><source src="assets/torus-band-gaps.mp4" type="video/mp4"></video>
+                <span class="expand-visual" aria-hidden="true">⤢</span>
+              </a>
+              <figcaption><a class="paper-caption" href="https://doi.org/10.1016/j.jmps.2016.04.001">Universality of the frequency spectrum of laminates <span aria-hidden="true">↗</span></a></figcaption>
+            </figure>
+            <figure id="feature-bilayer" class="feature-slide" role="group" aria-roledescription="slide" aria-label="5 of 5, diode-like thermoelastic response" data-dwell="13000" aria-hidden="true" inert>
+              <a class="slide-visual" href="assets/diode-simulation.mp4" aria-label="Open the diode-like thermoelastic response animation full size" title="Open the diode-like thermoelastic response animation full size">
+                <video muted loop playsinline preload="none" poster="assets/diode-simulation.webp" aria-label="Two sets of three plots compare left and right thermal incidence. The middle plots show temperature near the bilayer. The outer plots show weak outgoing elastic stress for heating from the silica side and strong outgoing stress for heating from the copper side."><source src="assets/diode-simulation.mp4" type="video/mp4"></video>
+                <span class="expand-visual" aria-hidden="true">⤢</span>
+              </a>
+              <figcaption><a class="paper-caption" href="https://mechanicsarxiv.org/index.php/engineering/preprint/download/144/142/113#page=4" title="Earlier preprint, Figure 4">Multiphysics bianisotropy in wave-diffusion metamaterials <span aria-hidden="true">↗</span></a></figcaption>
+            </figure>
           </div>
-        </div>
-      </div>
-      <div class="feature-slide science-slide" id="feature-refraction" role="group" aria-roledescription="slide" aria-label="3 of 5, negative refraction" data-caption="Lustig, Elbaz, Muhafra &amp; Shmuel · JMPS (2019)" data-dwell="9000" aria-hidden="true" inert>
-        <div class="wrap science-layout">
-          <div class="science-copy">
-            <h2>When an elastic beam bends <em>the other way</em></h2>
-            <p>A 100 kHz pressure wave strikes a layered solid. The beam carries energy into the laminate even as the component of energy flow along the interface reverses direction.</p>
-            <div class="science-links"><a href="assets/lustig-refraction.mp4">Enlarge animation</a><a href="https://doi.org/10.1016/j.jmps.2019.103719">Read the paper <span aria-hidden="true">↗</span></a></div>
+          <div class="feature-controls" role="group" aria-label="Slideshow controls" hidden>
+            <button class="selector" type="button" title="Heat and elastic waves" aria-label="Show heat and elastic waves" aria-controls="feature-thermal" aria-pressed="true"><span></span></button>
+            <button class="selector" type="button" title="Frozen elastic wave" aria-label="Show elastic-wave animation" aria-controls="feature-waves" aria-pressed="false"><span></span></button>
+            <button class="selector" type="button" title="Negative refraction" aria-label="Show negative refraction" aria-controls="feature-refraction" aria-pressed="false"><span></span></button>
+            <button class="selector" type="button" title="Torus flow and band gaps" aria-label="Show torus flow and band gaps" aria-controls="feature-torus" aria-pressed="false"><span></span></button>
+            <button class="selector" type="button" title="Thermoelastic bilayer" aria-label="Show diode-like thermoelastic response" aria-controls="feature-bilayer" aria-pressed="false"><span></span></button>
+            <button class="motion-control" type="button" aria-label="Pause slideshow"><span class="motion-icon" aria-hidden="true"></span></button>
           </div>
-          <video class="science-film" muted loop playsinline preload="none" poster="assets/lustig-refraction.webp" aria-label="Finite-element simulation of a 100 kHz pressure wave. Arrows show the incident and negatively refracted energy directions on opposite sides of the interface normal."><source src="assets/lustig-refraction.mp4" type="video/mp4"></video>
-        </div>
-      </div>
-      <div class="feature-slide science-slide" id="feature-torus" role="group" aria-roledescription="slide" aria-label="4 of 5, torus flow and band gaps" data-caption="Shmuel &amp; Band · JMPS (2016), laminate (b)" data-dwell="10500" aria-hidden="true" inert>
-        <div class="wrap science-layout">
-          <div class="science-copy">
-            <h2>Reading band gaps from <em>a straight line</em></h2>
-            <p>As frequency rises, the orange point follows a straight path that wraps around the torus. Each time it enters the shaded region on the left, the frequency marker on the right enters a band gap.</p>
-            <div class="science-links"><a href="assets/torus-band-gaps.mp4">Enlarge animation</a><a href="https://doi.org/10.1016/j.jmps.2016.04.001">Read the paper <span aria-hidden="true">↗</span></a></div>
-          </div>
-          <video class="science-film" muted loop playsinline preload="none" poster="assets/torus-band-gaps.webp" aria-label="A moving point on the folded torus and a horizontal frequency marker on the Bloch band diagram cross their shaded gap boundaries together."><source src="assets/torus-band-gaps.mp4" type="video/mp4"></video>
-        </div>
-      </div>
-      <div class="feature-slide science-slide" id="feature-bilayer" role="group" aria-roledescription="slide" aria-label="5 of 5, diode-like thermoelastic response" data-caption="Shmuel &amp; Willis · Simulation accompanying the earlier preprint" data-dwell="13000" aria-hidden="true" inert>
-        <div class="wrap science-layout">
-          <div class="science-copy">
-            <h2>A diode-like response <em>to a thermal pulse</em></h2>
-            <p>The red curves show a thermal pulse entering the silica face (a) or the copper face (b). The blue curves show the elastic waves it generates. On the same stress scale, those waves are barely visible in (a) and pronounced in (b).</p>
-            <div class="science-links"><a href="assets/diode-simulation.mp4">Watch full size</a><a href="https://mechanicsarxiv.org/index.php/engineering/preprint/download/144/142/113#page=4">Preprint, Fig. 4 <span aria-hidden="true">↗</span></a></div>
-          </div>
-          <video class="science-film" muted loop playsinline preload="none" poster="assets/diode-simulation.webp" aria-label="Two sets of three plots compare left and right thermal incidence. The middle plots show temperature near the bilayer. The outer plots show weak outgoing elastic stress for heating from the silica side and strong outgoing stress for heating from the copper side."><source src="assets/diode-simulation.mp4" type="video/mp4"></video>
-        </div>
-      </div>
-      <div class="feature-footer wrap">
-        <span class="media-caption">Thermal pulse in red · Elastic response in blue</span>
-        <div class="feature-controls" role="group" aria-label="Slideshow controls" hidden>
-          <button class="selector" type="button" title="Heat and elastic waves" aria-label="Show heat and elastic waves" aria-controls="feature-thermal" aria-pressed="true"><span></span></button>
-          <button class="selector" type="button" title="Frozen elastic wave" aria-label="Show elastic-wave animation" aria-controls="feature-waves" aria-pressed="false"><span></span></button>
-          <button class="selector" type="button" title="Negative refraction" aria-label="Show negative refraction" aria-controls="feature-refraction" aria-pressed="false"><span></span></button>
-          <button class="selector" type="button" title="Torus flow and band gaps" aria-label="Show torus flow and band gaps" aria-controls="feature-torus" aria-pressed="false"><span></span></button>
-          <button class="selector" type="button" title="Thermoelastic bilayer" aria-label="Show diode-like thermoelastic response" aria-controls="feature-bilayer" aria-pressed="false"><span></span></button>
-          <button class="motion-control" type="button" aria-label="Pause slideshow"><span class="motion-icon" aria-hidden="true"></span></button>
         </div>
       </div>
     </section>
@@ -138,8 +129,8 @@
               <details class="grant" id="exceptional">
                 <summary aria-labelledby="exceptional-name exceptional-agency" aria-describedby="exceptional-description exceptional-action">
                   <span class="grant-name" role="heading" aria-level="4" id="exceptional-name">EXCEPTIONAL — Non-Hermitian elastodynamics</span>
-                  <span class="grant-agency" id="exceptional-agency">European Research Council · Consolidator Grant · 2022–2029</span>
-                  <span class="grant-description" id="exceptional-description">Pressure and shear waves can merge at an exceptional point in a laminate, even when its layers neither amplify nor absorb energy. We study how these points redirect energy, convert one polarization into another and allow a wave to enter a solid even when its group velocity across the layers vanishes.</span>
+                  <span class="grant-agency" id="exceptional-agency"><img class="agency-logo" src="assets/projects/erc-eu.png" width="842" height="298" alt="" loading="lazy"><span>European Research Council · Consolidator Grant · 2022–2029</span></span>
+                  <span class="grant-description" id="exceptional-description"><span>One of the greatest challenges is to engineer metamaterials that manipulate waves by design. Of particular interest are elastic waves, since numerous mechanical applications require their control—vibration isolation, ultrasonography, energy harvesting and cloaking, to name a few. The forefront of research in wave control emerged from a seemingly unrelated theory, quantum mechanics, with the development of its non-Hermitian formalism. This formalism describes nonconservative systems that exchange energy with their environment. By drawing analogies between this formalism and those of classical systems, researchers have discovered phenomena that defy intuition, phenomena such as zero reflection and chiral absorption, and have exploited them to control light, sound, and elastic waves. Can we go beyond these analogies?</span><span>In this project, we show that the answer is yes, owing to the tensorial nature of elastodynamics, a nature that is unparalleled in other physics.</span></span>
                   <span class="grant-action" id="exceptional-action">12 papers</span>
                 </summary>
                 <div class="grant-body">
@@ -166,8 +157,8 @@
               <details class="grant" id="electromomentum-3d">
                 <summary aria-labelledby="electromomentum-3d-name electromomentum-3d-agency" aria-describedby="electromomentum-3d-description electromomentum-3d-action">
                   <span class="grant-name" role="heading" aria-level="4" id="electromomentum-3d-name">Extreme electro-momentum metamaterials for directional sensing and transport: 3D modeling</span>
-                  <span class="grant-agency" id="electromomentum-3d-agency">U.S. Army Research Office · 2026–2029</span>
-                  <span class="grant-description" id="electromomentum-3d-description">How does a piezoelectric composite respond to an elastic wave arriving from an arbitrary direction? We are developing three-dimensional models that connect the arrangement of its constituents to the electrical signal generated by their motion.</span>
+                  <span class="grant-agency" id="electromomentum-3d-agency"><img class="agency-logo" src="assets/projects/aro.png" width="190" height="190" alt="" loading="lazy"><span>U.S. Army Research Office · 2026–2029</span></span>
+                  <span class="grant-description" id="electromomentum-3d-description">Efficient directional sensing and control of acoustic and elastic waves are critical enablers for imaging, ranging, and mapping in complex environments. Acoustic metamaterials with electromomentum coupling have a constitutive coupling between momentum and electric field, which serves as a tunable knob for realizing such devices. To date, the response and optimal design of 3D metamaterials with electromomentum coupling remain unexplored. This proposal aims to close this knowledge gap as part of our collaboration with the MURI project 84901-PE-MUR.</span>
                   <span class="grant-action" id="electromomentum-3d-action">4 papers</span>
                 </summary>
                 <div class="grant-body">
@@ -185,15 +176,18 @@
               <details class="grant" id="adaptive-stress-heat">
                 <summary aria-labelledby="adaptive-stress-heat-name adaptive-stress-heat-agency" aria-describedby="adaptive-stress-heat-description adaptive-stress-heat-action">
                   <span class="grant-name" role="heading" aria-level="4" id="adaptive-stress-heat-name">Metamaterials for adaptive stress–heat control</span>
-                  <span class="grant-agency" id="adaptive-stress-heat-agency">Israel Ministry of Innovation, Science and Technology · Approved October 2026, subject to final agreement and budget</span>
-                  <span class="grant-description" id="adaptive-stress-heat-description">With Beni Cukurel, we are investigating how an asymmetric microstructure couples heat diffusion to elastic motion. We aim to design thermoelastic composites and test how strongly a heat pulse can launch a stress wave.</span>
-                  <span class="grant-action" id="adaptive-stress-heat-action">Project details</span>
+                  <span class="grant-agency" id="adaptive-stress-heat-agency"><img class="agency-logo" src="assets/projects/most-innovation.png" width="390" height="115" alt="" loading="lazy"><span>Israel Ministry of Innovation, Science and Technology</span></span>
+                  <span class="grant-description" id="adaptive-stress-heat-description">With Beni Cukurel’s group, we propose to design and fabricate unprecedented composite materials with thermomechanical properties not found in nature. The envisaged metamaterials aim to program heat conduction and stress flow. Our approach is to break spatial symmetries at the microscale to induce interactions between otherwise disparate physical fields. These engineered interactions manifest in macroscopic material behavior as cross-coupling terms.</span>
+                  <span class="grant-action" id="adaptive-stress-heat-action">Publications (2)</span>
                 </summary>
                 <div class="grant-body">
                   <p class="grant-meta">Three-year project coordinated by Gal Shmuel with Beni Cukurel.</p>
                   <div class="grant-links"><a href="https://meeng.technion.ac.il/smart-metamaterials-research-grant/">Technion grant announcement (Hebrew)</a></div>
-                  <p class="grant-subheading">Publications</p>
-                  <p class="grant-empty">No paper in the group’s bibliography currently acknowledges this award.</p>
+                  <p class="grant-subheading">Related project publications</p>
+                  <ul class="grant-related-papers">
+                    <li><a class="grant-paper" href="publications.html#multiphysics-bianisotropy-in-wave-diffusion-metamaterials">Multiphysics bianisotropy in wave-diffusion metamaterials</a><span class="grant-ref">G. Shmuel and J. R. Willis · <i>Phys. Rev. Lett.</i> · Accepted 2026 · <a href="https://doi.org/10.1103/5wrg-sq8s">Journal article</a></span></li>
+                    <li><a class="grant-paper" href="publications.html#dynamic-homogenization-and-emergent-bianisotropy-in-thermoelasticity">Dynamic homogenization and emergent bianisotropy in thermoelasticity</a><span class="grant-ref">G. Shmuel and J. R. Willis · <i>J. Mech. Phys. Solids</i> 220, 106949 (2027) · Online 2026 · <a href="https://doi.org/10.1016/j.jmps.2026.106949">Journal article</a></span></li>
+                  </ul>
                 </div>
               </details>
             </div>
@@ -204,7 +198,7 @@
               <details class="grant" id="electromomentum">
                 <summary aria-labelledby="electromomentum-name electromomentum-agency" aria-describedby="electromomentum-description electromomentum-action">
                   <span class="grant-name" role="heading" aria-level="4" id="electromomentum-name">Electro-momentum coupling in piezoelectric composites</span>
-                  <span class="grant-agency" id="electromomentum-agency">Israel Science Foundation · 2020–2025</span>
+                  <span class="grant-agency" id="electromomentum-agency"><img class="agency-logo" src="assets/projects/isf.png" width="225" height="225" alt="" loading="lazy"><span>Israel Science Foundation · 2020–2025</span></span>
                   <span class="grant-description" id="electromomentum-description">Arranging piezoelectric constituents asymmetrically can make the momentum of the composite depend on an electric field. We developed models that explain how this coupling changes wave speed and how an external circuit can tune the phase of waves reflected from opposite faces.</span>
                   <span class="grant-action" id="electromomentum-action">8 papers</span>
                 </summary>
@@ -228,7 +222,7 @@
               <details class="grant" id="topology-optimization">
                 <summary aria-labelledby="topology-optimization-name topology-optimization-agency" aria-describedby="topology-optimization-description topology-optimization-action">
                   <span class="grant-name" role="heading" aria-level="4" id="topology-optimization-name">Topology optimization of soft dielectrics for dynamic metamaterials</span>
-                  <span class="grant-agency" id="topology-optimization-agency">Israel Ministry of Science and Technology · 2019–2022</span>
+                  <span class="grant-agency" id="topology-optimization-agency"><img class="agency-logo" src="assets/projects/most.png" width="390" height="92" alt="" loading="lazy"><span>Israel Ministry of Science and Technology · 2019–2022</span></span>
                   <span class="grant-description" id="topology-optimization-description">With Oded Amir, we optimized the arrangement of two soft dielectrics to widen the range of frequencies they block and increase how far a voltage can shift that range. We also used optimization to strengthen electro-momentum coupling in piezoelectric laminates.</span>
                   <span class="grant-action" id="topology-optimization-action">11 papers</span>
                 </summary>
@@ -253,7 +247,7 @@
               <details class="grant" id="tunable-stop-bands">
                 <summary aria-labelledby="tunable-stop-bands-name tunable-stop-bands-agency" aria-describedby="tunable-stop-bands-description tunable-stop-bands-action">
                   <span class="grant-name" role="heading" aria-level="4" id="tunable-stop-bands-name">Tunable stop-bands in soft electroactive composites</span>
-                  <span class="grant-agency" id="tunable-stop-bands-agency">United States–Israel Binational Science Foundation · 2015–2019</span>
+                  <span class="grant-agency" id="tunable-stop-bands-agency"><img class="agency-logo" src="assets/projects/bsf.png" width="166" height="90" alt="" loading="lazy"><span>United States–Israel Binational Science Foundation · 2015–2019</span></span>
                   <span class="grant-description" id="tunable-stop-bands-description">Applying a voltage deforms a soft dielectric and changes which elastic waves can pass through it. With Dennis Kochmann, we showed how to tune frequency bands that block waves for every direction and polarization in a two-dimensional fiber composite.</span>
                   <span class="grant-action" id="tunable-stop-bands-action">19 papers</span>
                 </summary>
@@ -287,7 +281,7 @@
               <details class="grant" id="wave-localization">
                 <summary aria-labelledby="wave-localization-name wave-localization-agency" aria-describedby="wave-localization-description wave-localization-action">
                   <span class="grant-name" role="heading" aria-level="4" id="wave-localization-name">Wave localization in disordered dielectric elastomers</span>
-                  <span class="grant-agency" id="wave-localization-agency">Israel Science Foundation · 2015–2019</span>
+                  <span class="grant-agency" id="wave-localization-agency"><img class="agency-logo" src="assets/projects/isf.png" width="225" height="225" alt="" loading="lazy"><span>Israel Science Foundation · 2015–2019</span></span>
                   <span class="grant-description" id="wave-localization-description">Disorder can confine a wave to a small region of a solid. We studied how the spacing and properties of layers affect this localization in soft dielectric composites, and how voltage or stretching can change the waves that travel through them.</span>
                   <span class="grant-action" id="wave-localization-action">16 papers</span>
                 </summary>
@@ -323,8 +317,8 @@
               <details class="grant" id="muri">
                 <summary aria-labelledby="muri-name muri-agency" aria-describedby="muri-description muri-action">
                   <span class="grant-name" role="heading" aria-level="4" id="muri-name">Extreme electro-momentum metamaterials for directional sensing and phonon transport</span>
-                  <span class="grant-agency" id="muri-agency">U.S. Army Research Office · Multidisciplinary University Research Initiative · 2025–2029 · Unfunded international collaboration</span>
-                  <span class="grant-description" id="muri-description">Led by Andrea Alù, this collaboration studies how an electrical signal can reveal the direction of an elastic wave. Gal Shmuel participates as an unfunded international collaborator and leads the separately funded three-dimensional modeling project at the Technion.</span>
+                  <span class="grant-agency" id="muri-agency"><img class="agency-logo" src="assets/projects/aro.png" width="190" height="190" alt="" loading="lazy"><span>U.S. Army Research Office · Multidisciplinary University Research Initiative · 2025–2029 · Unfunded international collaboration</span></span>
+                  <span class="grant-description" id="muri-description">Led by Andrea Alù, this MURI team aims to develop and advance the fundamental science and technology necessary for new-generation piezoelectric metamaterial devices aimed at efficient, tunable, directional sensing and robust non-reciprocal transport based on <em>electro-momentum metamaterials</em>.</span>
                   <span class="grant-action" id="muri-action">Project details</span>
                 </summary>
                 <div class="grant-body">
@@ -364,26 +358,53 @@
             <p>C. Wu, G. Shmuel and H. Yin · <em>Proceedings of the Royal Society A</em> 482, 20260483 (2026)</p>
           </li>
         </ul>
-        <section class="publication-highlights" aria-labelledby="highlights-title">
+        <section class="publication-highlights" id="research-highlights" aria-labelledby="highlights-title">
           <h3 id="highlights-title">Research highlights</h3>
           <div class="stories">
             <article>
-              <a class="story" href="https://doi.org/10.1016/j.jmps.2024.105590">
-                <div class="story-image wave-image"><img src="assets/waves-frozen-mode.webp" alt="Computed energy flux for a shear wave entering a layered solid." loading="lazy"></div>
-                <p class="meta">Elastic waves · 2024</p>
-                <h4>When an elastic wave freezes in one direction <span aria-hidden="true">↗</span></h4>
+              <a class="story" href="https://doi.org/10.1103/5wrg-sq8s">
+                <div class="story-image"><img src="assets/research/thermoelastic-couplings.webp" width="852" height="702" alt="Diagram linking elasticity, inertia, heat capacity and heat conduction in a thermoelastic composite." loading="lazy"></div>
+                <p class="meta">Physical Review Letters · Accepted 2026</p>
+                <h4>Multiphysics bianisotropy in wave–diffusion metamaterials <span aria-hidden="true">↗</span></h4>
               </a>
-              <p>Three wave modes coalesce inside a layered solid. The group velocity across the layers vanishes, yet a finite fraction of the incident energy is transmitted.</p>
-              <small>Simulation by Fishman, Elbaz, Varma &amp; Shmuel.</small>
+              <p>In an asymmetric laminate, a mechanical force can make the average temperature oscillate even when the average strain is zero. Reversing the order of the layers changes how mechanical motion and heat influence one another.</p>
+              <small>Shmuel &amp; Willis · Diagram from Fig. 1.</small>
             </article>
             <article>
-              <a class="story" href="https://doi.org/10.1016/j.ijnonlinmec.2026.105401">
-                <div class="story-image soft-image"><img src="assets/soft-dielectric-actuator.webp" alt="Schematic of a soft membrane with compliant electrodes before and after loading." loading="lazy"></div>
-                <p class="meta">Soft materials · 2026</p>
-                <h4>What changes when a soft actuator shrinks? <span aria-hidden="true">↗</span></h4>
+              <a class="story" href="https://doi.org/10.1103/tx76-hshd">
+                <div class="story-image"><img src="assets/thermal-reflection.png" width="1550" height="820" alt="Plots comparing the magnitude and phase of thermal reflection for heating from opposite faces of layered conductors." loading="lazy"></div>
+                <p class="meta">Physical Review Letters · 2025</p>
+                <h4>Thermally bianisotropic metamaterials induced by spatial asymmetry <span aria-hidden="true">↗</span></h4>
               </a>
-              <p>As a dielectric elastomer gets thinner, its interfaces play a larger role. Our model predicts how their properties shift the voltage at which the actuator loses stability.</p>
-              <small>Schematic by Singh, Shmuel &amp; Sharma.</small>
+              <p>Heating a layered conductor from opposite faces can produce different reflected temperature signals. We show how spatial asymmetry creates couplings between temperature and heat flux that account for this difference at the scale of the whole material.</p>
+              <small>Shmuel &amp; Willis · Thermal reflection from Fig. 5.</small>
+            </article>
+            <article>
+              <a class="story" href="https://doi.org/10.1016/j.jmps.2026.106949">
+                <div class="story-image"><img src="assets/research/acoustic-attenuation.webp" width="1250" height="422" alt="Acoustic decay rate and mode lifetime calculated for a laminate, with and without the emergent couplings." loading="lazy"></div>
+                <p class="meta">Journal of the Mechanics and Physics of Solids · Online 2026</p>
+                <h4>Dynamic homogenization and emergent bianisotropy in thermoelasticity <span aria-hidden="true">↗</span></h4>
+              </a>
+              <p>How quickly does sound decay in a composite that also conducts heat? Our effective model reproduces both the acoustic and thermal modes of a periodic laminate. It shows how couplings that emerge between layers can change the lifetime of an acoustic wave.</p>
+              <small>Shmuel &amp; Willis · Acoustic attenuation from the authors’ manuscript, Fig. 3a–b.</small>
+            </article>
+            <article>
+              <a class="story" href="https://doi.org/10.1038/s41578-025-00860-9">
+                <div class="story-image"><img src="assets/research/phononic-symmetry.webp" width="1180" height="440" alt="Two honeycomb lattices illustrate how alternating the size of the sites breaks inversion symmetry." loading="lazy"></div>
+                <p class="meta">Nature Reviews Materials · 2026</p>
+                <h4>Symmetry-driven artificial phononic media <span aria-hidden="true">↗</span></h4>
+              </a>
+              <p>Which symmetries determine how sound and elastic waves travel? This review traces how the geometry of a phononic material and its symmetries in time govern wave transport, including when waves can travel differently in opposite directions.</p>
+              <small>Yves et al. · Illustration of inversion symmetry in a honeycomb lattice.</small>
+            </article>
+            <article>
+              <a class="story" href="https://doi.org/10.1016/j.jmps.2024.105590">
+                <div class="story-image"><img src="assets/waves-frozen-mode.webp" width="512" height="288" alt="Computed energy flux for a shear wave entering a layered solid at a third-order exceptional point." loading="lazy"></div>
+                <p class="meta">Journal of the Mechanics and Physics of Solids · 2024</p>
+                <h4>Third-order exceptional points and frozen modes in planar elastic laminates <span aria-hidden="true">↗</span></h4>
+              </a>
+              <p>Three elastic wave modes can merge in a planar laminate at a third-order exceptional point. There, the group velocity across the layers falls to zero, yet the laminate still accepts energy from an incoming wave.</p>
+              <small>Fishman, Elbaz, Varma &amp; Shmuel · Simulated energy flux.</small>
             </article>
           </div>
         </section>
