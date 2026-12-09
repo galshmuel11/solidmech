@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Projects · Mechanics of Advanced Materials</title>
+  <link rel="canonical" href="projects.html">
+  <script>
+    const previousTopics = new Map([
+      ["#non-hermitian-mechanics", "exceptional"],
+      ["#multiphysics-coupling", "electromomentum"],
+      ["#active-and-smart-materials", "tunable-stop-bands"]
+    ]);
+    const project = previousTopics.get(location.hash);
+    location.replace("projects.html" + (project ? "#" + project : ""));
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=projects.html"></noscript>
+</head>
+<body><main><h1>Projects</h1><p><a href="projects.html">Browse the group’s projects and publications</a>.</p></main></body>
+</html>

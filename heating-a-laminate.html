@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="How reversing a layered material changes the reflection of a temperature oscillation, from the work of Gal Shmuel and John R. Willis.">
+  <title>What changes when you heat the other side? · Mechanics of Advanced Materials</title>
+  <link rel="stylesheet" href="site.css?v=4">
+  <script src="site.js?v=4" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-row">
+      <a class="institution" href="https://meeng.technion.ac.il/en/">Technion <span>Faculty of Mechanical Engineering</span></a>
+      <a class="brand" href="index.html">Mechanics of Advanced Materials</a>
+      <span class="group-name">Gal Shmuel’s Group</span>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>Menu</button>
+    </div>
+    <nav id="main-nav" class="wrap" aria-label="Main navigation">
+      <a href="projects.html" aria-current="location">Projects</a>
+      <a href="people.html">People</a>
+      <a href="publications.html">Publications</a>
+      <a href="news.html">News &amp; events</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="media.html">In the media</a>
+      <a href="open-positions.html">Open positions</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main id="main" class="feature-page">
+    <article>
+      <div class="article-head">
+        <p class="eyebrow">Thermal metamaterials</p>
+        <h1>What changes when you heat <em>the other side?</em></h1>
+        <p class="byline">Research by Gal Shmuel and John R. Willis<br><i>Physical Review Letters</i> · 9 September 2025</p>
+      </div>
+      <div class="article-body">
+        <p>Imagine embedding a thin stack of layers in a uniform material and heating it periodically from one side. The resulting temperature oscillation is partly reflected by the stack. If we repeat the calculation from the other side at the same frequency, will the reflected signal have the same amplitude and phase?</p>
+        <p>For a mirror-symmetric stack, the two responses coincide. Changing the layer sequence can break this symmetry. In our calculations, the reflected signals then differ even though the transmitted signal is the same in both directions.</p>
+        <h2>Seeing the asymmetry</h2>
+        <p>The blue curves below show a symmetric three-layer stack. Its reflection magnitude ratio stays at one and its phase difference stays at zero. For the asymmetric stacks, the two faces become distinguishable as the heating frequency increases over the range shown.</p>
+      </div>
+      <figure class="result-figure">
+        <img src="assets/thermal-reflection.png" width="1550" height="820" alt="Two plots show the ratio of reflection magnitudes and the phase difference against heating frequency. The symmetric case stays at one and zero. The two asymmetric cases depart from these values.">
+        <figcaption>Calculated reflection for a symmetric trilayer (blue), an asymmetric bilayer (black) and an asymmetric trilayer (green). Figure 5, cropped from the article by Gal Shmuel and John R. Willis cited below. <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+      </figure>
+      <div class="article-body">
+        <h2>What a uniform model must remember</h2>
+        <p>We asked how a model that replaces the individual layers with a uniform medium could retain this directional information. Our homogenization theory identifies additional couplings between temperature and heat flux, and between temperature gradient and entropy. We call this effective behavior <em>thermal bianisotropy</em>.</p>
+        <div class="paper"><p class="eyebrow">The paper</p><h3>Thermally Bianisotropic Metamaterials Induced by Spatial Asymmetry</h3><p>Gal Shmuel and John R. Willis, <i>Physical Review Letters</i> <strong>135</strong>, 116303 (2025).</p><div class="paper-links"><a href="https://doi.org/10.1103/tx76-hshd">Journal article ↗</a><a href="https://solidmech.net.technion.ac.il/files/2025/09/GS_JRW_PRL_2025.pdf">Paper PDF ↗</a><a href="https://doi.org/10.5281/zenodo.16943049">Research data ↗</a></div></div>
+        <a class="text-link" href="publications.html#thermally-bianisotropic-metamaterials-induced-by-spatial-asymmetry">← Publication details</a>
+      </div>
+    </article>
+  </main>
+  <footer id="contact">
+    <div class="wrap footer-grid">
+      <div><p class="eyebrow">The group</p><h2>Mechanics at the Technion</h2><p>We combine theory, computation and experiments to understand how a material’s internal structure governs deformation, wave propagation and heat flow.</p><a class="text-link" href="people.html">Meet the group <span aria-hidden="true">→</span></a></div>
+      <div class="contact-info"><h3>Gal Shmuel</h3><p>Faculty of Mechanical Engineering<br>Technion – Israel Institute of Technology<br>Haifa, Israel</p><a href="mailto:meshmuel@technion.ac.il">meshmuel@technion.ac.il</a></div>
+    </div>
+  </footer>
+</body>
+</html>

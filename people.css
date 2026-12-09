@@ -1,0 +1,35 @@
+.pi-profile, .member-profile { display: grid; align-items: start; }
+.pi-profile { grid-template-columns: minmax(180px, 240px) minmax(0, 67ch); gap: clamp(22px, 4vw, 56px); margin-top: 22px; }
+.pi-profile img, .member-profile img { display: block; width: 100%; height: auto; object-fit: cover; object-position: center 30%; }
+.pi-portrait { aspect-ratio: 4 / 5; }
+.profile-copy h3 { font-size: clamp(22px, 2vw, 28px); }
+.profile-copy > p { color: var(--secondary); margin-top: .65em; }
+.profile-copy a, .position-notice a, .research-intro > p a { color: var(--accent); }
+.member-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(25px, 4vw, 58px); margin-top: 22px; }
+.member-profile { grid-template-columns: minmax(95px, 140px) minmax(0, 1fr); gap: clamp(14px, 2vw, 24px); }
+.member-profile img { aspect-ratio: 3 / 4; }
+.member-profile .profile-copy { font-size: 17px; line-height: 1.5; }
+.profile-copy .profile-role, .position-date, .alumni-name span { color: var(--muted); font: 500 15px/1.45 var(--sans); }
+.profile-copy .profile-role { margin-top: 3px; }
+.joining-link { display: inline-flex; align-items: center; gap: .35em; margin-top: 16px; min-height: 44px; }
+.alumni-group { max-width: 1050px; margin-top: 30px; }
+.alumni-group h3 { font-size: clamp(21px, 1.8vw, 25px); }
+.alumni-list { list-style: none; padding: 0; margin: 12px 0 0; }
+.alumni-list li { display: grid; grid-template-columns: minmax(225px, 1fr) 2fr; gap: 12px 32px; padding: 14px 0; border-top: 1px solid var(--line); }
+.alumni-name strong, .alumni-name span { display: block; }
+.alumni-name a { color: var(--accent); }
+.alumni-list p { color: var(--secondary); font-size: 17px; line-height: 1.5; }
+.position-notice { max-width: 74ch; }
+.position-date { margin: 0 0 10px; }
+.position-notice > p:not(.position-date), .position-notice ul { margin-block: .9em; }
+.position-notice h3 { margin-top: 1.4em; font-size: 23px; }
+.position-notice ul { padding-left: 1.3em; }
+@media (max-width: 800px) {
+  .member-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .pi-profile { grid-template-columns: 1fr; gap: 17px; }
+  .pi-profile img { width: min(62%, 230px); }
+  .alumni-list li { grid-template-columns: 1fr; gap: 5px; }
+  .member-profile { grid-template-columns: minmax(80px, 27%) minmax(0, 1fr); }
+}
