@@ -27,6 +27,8 @@ html:has(.home-page) { scroll-padding-top: var(--home-anchor-offset, 0px); }
 .expand-visual { position: absolute; right: 6px; bottom: 6px; display: grid; place-items: center; width: 28px; height: 28px; border: 1px solid #fff8; border-radius: 50%; background: #0c1920; color: white; font: 20px/1 var(--sans); }
 .slide-visual:is(:hover, :focus-visible) .expand-visual { background: white; color: #0c1920; }
 .feature-stage figcaption { margin-top: 8px; text-align: center; }
+.feature-note { display: block; font: 400 16px/1.35 var(--sans); text-wrap: balance; }
+.feature-note a:hover { color: white; }
 .paper-caption { color: #fff; font: 400 14px/1.4 var(--sans); text-decoration-color: #ffffff91; }
 .paper-caption:hover { color: white; text-decoration-color: white; }
 .feature-reel .feature-controls { justify-content: center; }
@@ -37,6 +39,7 @@ html:has(.home-page) { scroll-padding-top: var(--home-anchor-offset, 0px); }
   .group-intro { border-left-width: 2px; }
   .group-intro p { margin-top: 12px; }
   .slide-visual { height: clamp(185px, 58vw, 320px); }
+  .feature-note { font-size: 15px; }
   .paper-caption { font-size: 13.5px; }
 }
 .home-section { padding-block: clamp(36px, 4.8vw, 64px); border-top: 1px solid var(--line); }
