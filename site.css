@@ -155,6 +155,7 @@ footer p:not(.eyebrow) { max-width: 59ch; color: var(--secondary); margin: .5rem
 .contact-columns address { font-style: normal; margin: 0 0 12px; }
 .contact-columns p { margin: 0 0 12px; }
 .section-copy { max-width: 66ch; margin: 12px 0; }
+.blank-portrait { width: 100%; aspect-ratio: 3 / 4; background: var(--surface); }
 @media (max-width: 900px) {
   .theme-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 20px; }
 }
@@ -188,4 +189,34 @@ footer p:not(.eyebrow) { max-width: 59ch; color: var(--secondary); margin: .5rem
 }
 @media (prefers-reduced-motion: reduce) {
   .feature-slide { transition: none; }
+}
+
+@keyframes page-entry {
+  from { opacity: 0; transform: translateY(16px); }
+}
+@media screen and (prefers-reduced-motion: no-preference) {
+  main { --reveal-ease: cubic-bezier(.25, 1, .5, 1); }
+  .group-intro > *, .feature-reel, .research-intro > h1,
+  .research-intro > p, .article-head {
+    animation: page-entry .75s var(--reveal-ease) backwards;
+  }
+  .group-intro > p, .research-intro > h1 + p { animation-delay: .12s; }
+  .feature-reel { animation-delay: .24s; }
+  .feature-reel:focus-within, .research-intro > p:focus-within, .article-head:focus-within {
+    animation-duration: 0s;
+    animation-delay: 0s;
+  }
+
+  .reveal-item.reveal-pending:not(:focus-within, :target) {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  .reveal-item:not(.reveal-pending, :focus-within, :target) {
+    transition: opacity .75s var(--reveal-ease), transform .75s var(--reveal-ease);
+    transition-delay: var(--reveal-delay);
+  }
+  .reveal-words.reveal-pending:not(:target) > span { opacity: 0; }
+  .reveal-words:not(.reveal-pending, :target) > span {
+    transition: opacity 1s var(--reveal-ease) var(--word-delay);
+  }
 }

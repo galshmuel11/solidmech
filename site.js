@@ -21,6 +21,64 @@ document.addEventListener("keydown", event => {
 
 const carousel = document.querySelector(".hero");
 if (carousel) initializeCarousel(carousel);
+initializeReveals();
+
+function initializeReveals() {
+  if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  const observer = new IntersectionObserver(entries => {
+    // Stagger only siblings entering together, even far down a long list.
+    const counts = new Map();
+    for (const { target, isIntersecting } of entries) {
+      if (!isIntersecting) continue;
+      observer.unobserve(target);
+      if (target.classList.contains("reveal-item")) {
+        const group = target.parentElement;
+        const index = counts.get(group) || 0;
+        counts.set(group, index + 1);
+        target.style.setProperty("--reveal-delay", Math.min(index, 3) * 100 + "ms");
+      }
+      target.classList.remove("reveal-pending");
+    }
+  });
+
+  const targets = document.querySelector("main").querySelectorAll(`
+    .section-heading > h2, .research-section > h2, .project-group > :is(h2, h3),
+    .article-body > h2, .publication-year > h2,
+    :is(.stories, .home-briefs, .home-people, .home-gallery, .home-coverage, .home-contact, .home-papers) > *,
+    .section-heading > a, .home-announcement, .grant, .pi-profile, .member-profile, .news-event,
+    .announcement-list > li, .gallery-entry, .coverage-item, .contact-columns > section,
+    .project-figure, .result-figure, .project-papers > li, .publication-list > li
+  `);
+  // If the script arrived late, leave already visible content alone.
+  const painted = performance.getEntriesByName("first-contentful-paint").length > 0;
+  const candidates = [...targets].filter(target => {
+    if (!painted) return true;
+    const { top, bottom } = target.getBoundingClientRect();
+    return top >= window.innerHeight || bottom <= 0;
+  });
+  for (const target of candidates) {
+    const heading = target.matches("h2, h3") && !target.childElementCount;
+    if (heading) prepareHeading(target);
+    target.classList.add(heading ? "reveal-words" : "reveal-item", "reveal-pending");
+    observer.observe(target);
+  }
+}
+
+function prepareHeading(heading) {
+  const title = heading.textContent.trim();
+  const words = title.split(/\s+/);
+  heading.setAttribute("aria-label", title);
+  heading.replaceChildren();
+  words.forEach((word, index) => {
+    const span = document.createElement("span");
+    span.textContent = word;
+    span.setAttribute("aria-hidden", "true");
+    span.style.setProperty("--word-delay", 200 * index / Math.max(1, words.length - 1) + "ms");
+    if (index) heading.append(" ");
+    heading.append(span);
+  });
+}
 
 function initializeCarousel(hero) {
   const slides = [...hero.querySelectorAll(".feature-slide")];
