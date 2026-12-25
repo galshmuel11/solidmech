@@ -34,6 +34,10 @@
 .grant-figure img { display: block; width: 100%; max-height: 170px; object-fit: contain; object-position: left; }
 .grant-figure figcaption { font: 400 14px/1.45 var(--sans); color: var(--muted); margin-top: 5px; }
 .home-section .project-directory { margin-top: 0; }
+.home-section .grant:not([open]) .grant-description { display: none; }
+.home-section .grant summary { padding-block: 14px; }
+.home-section .grant summary .grant-action { margin-top: 4px; }
+.eu-notice { max-width: 88ch; margin-top: 10px; font: 400 15px/1.45 var(--sans); color: var(--secondary); }
 @media (min-width: 950px) {
   .project-group { display: grid; grid-template-columns: minmax(145px, 1fr) minmax(0, 4fr); gap: 26px; align-items: start; }
   .project-group > h2, .project-group > h3 { padding-top: 20px; border-top: 1px solid var(--line); }

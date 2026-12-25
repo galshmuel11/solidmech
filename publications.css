@@ -1,3 +1,37 @@
+.publication-tools, .publication-filter, .publication-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+.publication-tools {
+  margin-top: 20px;
+  padding-block: 12px;
+  border-block: 1px solid var(--line);
+  justify-content: space-between;
+  font: 600 16px/1.4 var(--sans);
+}
+.publication-filter { gap: 8px 12px; min-width: 0; }
+.publication-filter select {
+  max-width: 100%;
+  min-height: 40px;
+  padding: 5px 10px;
+  border: 1px solid var(--muted);
+  border-radius: 3px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 400;
+}
+.publication-filter select:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.publication-filter output { color: var(--muted); font-weight: 400; }
+.publication-links a { display: inline-flex; gap: 4px; align-items: center; min-height: 40px; }
+
+@media (max-width: 610px) {
+  .publication-filter { width: 100%; justify-content: space-between; }
+  .publication-filter select { order: 1; width: 100%; }
+}
+
 .publication-layout {
   display: grid;
   grid-template-columns: 120px minmax(0, 1fr);
@@ -30,7 +64,7 @@
 .publication-list h3 a:hover { text-decoration: underline; }
 
 .bibliography { max-width: 960px; }
-.publication-year + .publication-year { margin-top: clamp(32px, 4vw, 56px); }
+.publication-year:not([hidden]) ~ .publication-year { margin-top: clamp(32px, 4vw, 56px); }
 .publication-year h2 { margin-bottom: 12px; font-size: 26px; scroll-margin-top: 16px; }
 .publication-list { list-style: none; margin: 0; padding: 0; }
 .publication-list li { padding: 16px 0; border-top: 1px solid var(--line); scroll-margin-top: 16px; }
