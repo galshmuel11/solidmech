@@ -21,8 +21,10 @@
   <link rel="stylesheet" href="home.css?v=527427b8">
   <script src="site.js?v=279f36eb" defer></script>
   <link rel="stylesheet" href="projects.css?v=b0e5169b">
+  <link rel="stylesheet" href="home-design.css?v=d9a62eae">
   <script src="projects.js" defer></script>
   <script src="home-nav.js" defer></script>
+  <script src="home-abstracts.js?v=750944bb" defer></script>
 </head>
 <body class="home-page">
   <a class="skip" href="#main">Skip to content</a>
@@ -52,6 +54,7 @@
         <div class="group-intro">
           <h1 id="home-intro-title">Designing materials where <em>mechanics, physics, and math</em> meet</h1>
           <p>We develop theories and models for composite, active, and soft materials. Our objective is to unveil and predict the rich physical phenomena that arise in these materials from dynamics, deformation, microstructure, symmetry breaking, and coupled-field interactions. These insights advance metamaterials: artificial composites with macroscopic properties not found in nature or superior to those of their constituents.</p>
+          <a href="#research-highlights" class="story-next">Research highlights <span aria-hidden="true">→</span></a>
         </div>
         <div class="feature-reel" role="region" aria-roledescription="carousel" aria-label="Featured research">
           <div class="feature-stage">
@@ -113,51 +116,52 @@
       <div class="wrap">
         <div class="section-heading">
           <h2 id="highlights-title">Research highlights</h2>
+          <a class="text-link" href="publications.html">All publications <span aria-hidden="true">→</span></a>
         </div>
         <div class="stories">
           <article>
             <a class="story" href="https://doi.org/10.1103/5wrg-sq8s">
               <div class="story-image"><img src="assets/research/thermoelastic-couplings.webp" width="852" height="702" alt="Diagram linking elasticity, inertia, heat capacity and heat conduction in a thermoelastic composite." loading="lazy"></div>
               <p class="meta">Physical Review Letters · 2026</p>
-              <h3>Multiphysics bianisotropy in wave–diffusion metamaterials <span aria-hidden="true">↗</span></h3>
+              <h3 id="highlight-multiphysics">Multiphysics bianisotropy in wave–diffusion metamaterials <span aria-hidden="true">↗</span></h3>
             </a>
-            <p>A periodic force can make a laminate’s average temperature oscillate even at zero average strain. We also simulated heating a clamped bilayer from each side in turn. For the same temperature pulse, the peak pressure at the heated clamp was nearly 25 times as high on the copper side as on the silica side.</p>
+            <p id="abstract-multiphysics" class="abstract">Many physical systems, including thermoelastic solids, ionic conductors, and piezoelectric semiconductors, exhibit coupled wave-diffusion dynamics in which propagating fields interact with dissipative transport. Using homogenization, we show that microscopic asymmetries generate macroscopic cross-couplings beyond these conventional interactions. In thermoelastic media, these couplings enable mechanically driven temperature oscillations at zero macroscopic strain and produce directional asymmetries in thermomechanical responses, suggesting ways to manipulate coupled signals through microstructural design.</p>
             <small>Shmuel &amp; Willis · <a href="https://journals.aps.org/prl/pdf/10.1103/5wrg-sq8s#page=2">Couplings in Fig. 1</a> · <a href="https://journals.aps.org/prl/pdf/10.1103/5wrg-sq8s#page=5">Pressure in Fig. 4</a></small>
           </article>
           <article>
             <a class="story" href="https://doi.org/10.1103/tx76-hshd">
               <div class="story-image"><img src="assets/thermal-reflection.png" width="1550" height="820" alt="Plots comparing the magnitude and phase of thermal reflection for heating from opposite faces of layered conductors." loading="lazy"></div>
               <p class="meta">Physical Review Letters · 2025</p>
-              <h3>Thermally bianisotropic metamaterials induced by spatial asymmetry <span aria-hidden="true">↗</span></h3>
+              <h3 id="highlight-thermal">Thermally bianisotropic metamaterials induced by spatial asymmetry <span aria-hidden="true">↗</span></h3>
             </a>
-            <p>Heating a layered conductor from opposite faces can produce different reflected temperature signals. We show how spatial asymmetry creates couplings between temperature and heat flux that account for this difference at the scale of the whole material.</p>
+            <p id="abstract-thermal" class="abstract">Breaking spatial symmetries can induce interactions between disparate physical fields, which manifest in the macroscopic properties of materials as cross-coupling terms. Prominent examples include Willis terms in phononics and bianisotropic terms in photonics. However, the development of analogous cross-couplings in heat conduction remains limited and incomplete; here, we close this knowledge gap. To this end, we introduce an exact and universal homogenization method to capture the macroscopic dynamics of various physical processes in heterogeneous media. For heat conduction and thermodynamics, the method shows that thermal bianisotropy emerges through the intentional design of spatial asymmetry. In certain conditions, the resulting macroscopic description is free from the infinite heat speed paradox inherent in Fourier’s law of conduction. We support the exact theory with examples based on heuristic homogenization of a canonical scattering problem. These results may benefit the design of thermal metamaterials with asymmetric response.</p>
             <small>Shmuel &amp; Willis · <a href="heating-a-laminate.html">What changes when you heat the other side?</a></small>
           </article>
           <article>
             <a class="story" href="https://doi.org/10.1016/j.jmps.2026.106949">
               <div class="story-image"><img src="assets/research/acoustic-attenuation.webp" width="1250" height="422" alt="Acoustic decay rate and mode lifetime calculated for a laminate, with and without the emergent couplings." loading="lazy"></div>
               <p class="meta">Journal of the Mechanics and Physics of Solids · 2027 · Online 2026</p>
-              <h3>Dynamic homogenization and emergent bianisotropy in thermoelasticity <span aria-hidden="true">↗</span></h3>
+              <h3 id="highlight-homogenization">Dynamic homogenization and emergent bianisotropy in thermoelasticity <span aria-hidden="true">↗</span></h3>
             </a>
-            <p>How long does sound persist in a material that conducts heat? For one acoustic mode in a laminate of silica, diamond and copper, our model predicts about 3,200 oscillations before the amplitude falls to 37% of its initial value. Omitting the couplings that emerge from the layering cuts that prediction to about 2,200 oscillations.</p>
+            <p id="abstract-homogenization" class="abstract">We formulate a theory for the macroscopic response of heterogeneous thermoelastic media. The formulation employs independent driving fields and a Green-function representation, yielding exact nonlocal constitutive relations between the effective fields. Our theory predicts emergent cross-couplings between the elastic and thermal fields that are absent from the microscopic constitutive relations. We show that spatial inversion determines which of these couplings are permitted in the local limit, while spatial dispersion can retain inversion-odd couplings. For periodic laminates, a Fourier implementation shows that the effective model reproduces both acoustic-like and thermal-like Bloch dynamics, and that the emergent mixed couplings can strongly modify acoustic attenuation by altering the thermoelastic polarization of the modes. Finally, a generalized thermoelastic impedance reveals orientation-dependent thermoelastic conversion. Our framework provides a general homogenization route for uncovering emergent cross-couplings in other heterogeneous systems where propagating and diffusive fields coexist.</p>
             <small>Shmuel &amp; Willis · Fig. 3a–b of the authors’ manuscript. The example uses <i>kℓ</i> = 1.2.</small>
           </article>
           <article>
             <a class="story" href="https://doi.org/10.1038/s41578-025-00860-9">
               <div class="story-image"><img src="assets/research/phononic-symmetry.webp" width="1180" height="440" alt="Two honeycomb lattices illustrate how alternating the size of the sites breaks inversion symmetry." loading="lazy"></div>
               <p class="meta">Nature Reviews Materials · 2026</p>
-              <h3>Symmetry-driven artificial phononic media <span aria-hidden="true">↗</span></h3>
+              <h3 id="highlight-symmetry">Symmetry-driven artificial phononic media <span aria-hidden="true">↗</span></h3>
             </a>
-            <p>Which symmetries determine how sound and elastic waves travel? This review traces how the geometry of a phononic material and its symmetries in time govern wave transport, including when waves can travel differently in opposite directions.</p>
+            <p id="abstract-symmetry" class="abstract">Phonons are quasiparticles associated with mechanical vibrations in materials. They are at the root of the propagation of sound and elastic waves, as well as of thermal phenomena, which are pervasive in our everyday life and in many technologies. The fundamental understanding and control of phonon responses in natural and artificial media are key in the context of communications, isolation, energy harvesting and control, sensing and imaging. It has recently been realized that controlling different symmetry classes at the microscopic and mesoscopic scales in synthetic media offers a powerful tool to precisely tailor phononic responses for advanced acoustic and elastodynamic wave control. In this Review, we survey the recent progress in the design and synthesis of artificial phononic media, namely phononic crystals and metamaterials, guided by symmetry principles. Starting from tailored broken spatial symmetries, we discuss their interplay with time symmetries for non-reciprocal and non-conservative phenomena. We also address broader concepts that combine multiple symmetry classes to induce exotic phononic wave transport. We conclude with an outlook on future research directions based on symmetry engineering for the advanced control of phononic waves.</p>
             <small>Yves et al. · Illustration of inversion symmetry in a honeycomb lattice.</small>
           </article>
           <article>
             <a class="story" href="https://doi.org/10.1016/j.jmps.2024.105590">
               <div class="story-image"><img src="assets/waves-frozen-mode.webp" width="512" height="288" alt="Computed energy flux for a shear wave entering a layered solid at a third-order exceptional point." loading="lazy"></div>
               <p class="meta">Journal of the Mechanics and Physics of Solids · 2024</p>
-              <h3>Third-order exceptional points and frozen modes in planar elastic laminates <span aria-hidden="true">↗</span></h3>
+              <h3 id="highlight-frozen-modes">Third-order exceptional points and frozen modes in planar elastic laminates <span aria-hidden="true">↗</span></h3>
             </a>
-            <p>Three elastic wave modes can merge in a planar laminate at a third-order exceptional point. There, the group velocity across the layers falls to zero, yet the laminate still accepts energy from an incoming wave.</p>
+            <p id="abstract-frozen-modes" class="abstract">Exceptional points (EPs) are degeneracies of two or more natural modes of open systems, which lead to unusual wave phenomena. Despite the robustness against imperfections of spatial EPs, they are less studied relative to temporal EPs, particularly in elastodynamics. However, elastic waves exhibit features not found in sound and light, which have proven useful for forming spatial EPs. Here, we harness these features to tune the coalescence of three eigenmodes in the Bloch spectrum of planar elastic laminates. We show that these third-order EPs give rise to <em>axially frozen modes</em>: anomalous transmitted waves with zero axial group velocity and finite transmittance. These modes, which were first reported in optics and required three-dimensional laminates, are achieved here in a planar setting thanks to elastodynamics tensorial structure, and expand the toolbox for elastic wave shaping.</p>
             <small>Fishman, Elbaz, Varma &amp; Shmuel · Simulated energy flux.</small>
           </article>
         </div>
@@ -458,7 +462,7 @@
         <div class="home-people">
           <figure>
             <img src="assets/people/gal-shmuel.webp" width="542" height="800" alt="Gal Shmuel" loading="lazy">
-            <figcaption><h3>Gal Shmuel</h3><p>Principal investigator</p></figcaption>
+            <figcaption><h3><a href="people.html">Gal Shmuel</a></h3><p>Principal investigator</p></figcaption>
           </figure>
           <figure>
             <img src="assets/people/ajeet-kumar-yadav.webp" width="800" height="800" alt="Ajeet Kumar Yadav" loading="lazy">
