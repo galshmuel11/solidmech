@@ -89,8 +89,7 @@
 .home-page .home-people { grid-template-columns:repeat(5,1fr); gap:20px; }
 .home-page .home-people figure { display:block; }
 .home-page .home-people figcaption { padding-top:14px; }
-.home-page .home-people img, .home-page .home-people .member-portrait { width:100%; margin:0; }
-.home-page .home-people .member-portrait img { width:110%; margin-top:-2%; }
+.home-page .home-people .member-portrait { display:inline-block; }
 .home-page #contact, .home-page .home-end { background:var(--night); color:var(--light); border-color:#bdeaff33; }
 #contact :is(.text-link, .home-contact a), .home-page .home-end a { color:var(--copper); }
 #contact :is(address,p), .home-page .home-end .wrap { color:var(--soft); }
